@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food delivery in Tashkent | Foodora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/layout.css">
+</head>
+<body data-page="home" data-root="">
+<div id="nav"></div>
+<main>
+<section class="hero"><div class="wrap hero-in">
+ <div><h1>Hot food at your door, in about 30 minutes.</h1>
+ <p class="lead">Order from 24 local restaurants. Plov, pizza, sushi and 1,600+ more dishes.</p>
+ <form id="heroSearch" class="search"><input id="heroQ" placeholder="Search burgers, plov, sushi..." aria-label="Search meals"><button class="btn">Search</button></form>
+ <p class="hint">Popular: <a data-href="foods.html?q=plov">Plov</a> <a data-href="foods.html?q=pizza">Pizza</a> <a data-href="foods.html?q=sushi">Sushi</a> <a data-href="foods.html?q=burger">Burger</a></p></div>
+ <div class="collage" id="collage"></div>
+</div></section>
+<section class="wrap sec"><div class="sec-h"><h2>Browse by category</h2><a data-href="foods.html">All foods</a></div><div class="cats" id="cats"></div></section>
+<section class="wrap sec"><div class="sec-h"><h2>Best-selling meals</h2><a data-href="foods.html?sort=popular">See more</a></div><div class="grid" id="best"></div></section>
+<section class="band"><div class="wrap sec"><div class="sec-h"><h2 class="inv">Special offers</h2><a class="inv" data-href="foods.html?sort=discount">All offers</a></div><div class="grid" id="offers"></div></div></section>
+<section class="wrap sec"><div class="sec-h"><h2>Featured restaurants</h2><a data-href="restaurants.html">All restaurants</a></div><div class="grid g3" id="rests"></div></section>
+<section class="wrap sec" id="recentSec" hidden><div class="sec-h"><h2>Recently viewed</h2></div><div class="grid" id="recent"></div></section>
+<section class="wrap sec"><div class="sec-h"><h2>What customers say</h2></div><div class="grid g3" id="reviews"></div></section>
+</main>
+<div id="foot"></div>
+<div id="toasts"></div>
+<div id="modal" class="modal" hidden></div>
+<script src="js/utils.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/donate-config.js"></script>
+<script src="js/donate.js"></script>
+</body>
+</html>
+

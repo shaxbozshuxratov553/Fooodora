@@ -1,0 +1,175 @@
+/* pages.css: restaurant header, about, contact, cart and checkout */
+/* restaurant header, about, contact */
+.rhead{background:var(--soft);padding:36px 0}
+.rhead-in{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.rhead img{width:220px;border-radius:var(--r)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:28px 0}
+.stats div{background:var(--soft);border-radius:var(--r);padding:18px;color:var(--mut)}
+.stats b{display:block;font:800 1.9rem "Bricolage Grotesque";color:var(--or-d)}
+.narrow h2{margin:30px 0 14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.clean{list-style:none;padding:0;display:grid;gap:10px;margin-top:16px}
+.clean b{display:inline-block;width:80px}
+.form{display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-weight:600}
+/* cart */
+.cart-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.item{display:grid;grid-template-columns:84px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.item img{width:84px;height:84px;object-fit:cover;border-radius:14px}
+.qty{display:inline-flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:99px;padding:2px}
+.qty button{width:30px;height:30px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;font-size:1.1rem}
+.rm{background:none;border:0;color:#C0392B;cursor:pointer;font-weight:600;margin-top:4px}
+.sum div{display:flex;justify-content:space-between;padding:6px 0}
+.sum .tot{font-weight:700;font-size:1.2rem;border-top:1px solid var(--line);margin-top:6px;padding-top:12px}
+.demo{background:#FFF8D6;border:1px solid #E8D56B;border-radius:12px;padding:10px 14px;font-size:.92rem;margin-bottom:14px}
+.pay{display:flex;gap:10px}
+.pay label{flex:1;border:1.5px solid var(--line);border-radius:14px;padding:12px;display:flex;gap:8px;cursor:pointer;font-weight:600}
+.empty{text-align:center;padding:60px 20px}
+.empty .big{font-size:4.5rem}
+.done{text-align:center;max-width:560px;margin:auto}
+.done .tick{width:84px;height:84px;border-radius:50%;background:var(--ok);color:#fff;font-size:2.6rem;display:grid;place-items:center;margin:0 auto 18px;animation:pop .5s}
+@keyframes pop{from{transform:scale(.2)}to{transform:scale(1)}}
+.orders{margin-top:40px}
+.orders .card{margin-bottom:12px}
+/* DONATE PAGE */
+
+#donateMain {
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 35px;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.06);
+}
+
+#donateMain h1 {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#donateMain > p {
+  text-align: center;
+  color: var(--mut);
+  margin-bottom: 35px;
+}
+
+#donateForm h2 {
+  font-size: 1.2rem;
+  margin: 28px 0 15px;
+}
+
+#amounts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.amt {
+  padding: 16px 8px;
+  border: 2px solid #eee;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.amt:hover,
+.amt.on {
+  border-color: var(--or);
+  background: var(--soft);
+  color: var(--or-d);
+}
+
+#customBox {
+  margin-top: 18px;
+}
+
+#customIn {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+#customIn:focus {
+  outline: none;
+  border-color: var(--or);
+}
+
+#customErr {
+  color: #e53935;
+  font-size: .85rem;
+}
+
+#methods {
+  display: flex;
+  gap: 12px;
+}
+
+.method {
+  padding: 15px 30px;
+  border: 2px solid #eee;
+  border-radius: 14px;
+  background: white;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.method:hover,
+.method.on {
+  border-color: var(--or);
+  background: var(--soft);
+}
+
+#donateForm > p {
+  margin: 12px 0;
+  color: var(--mut);
+}
+
+#payBtn {
+  width: 100%;
+  padding: 17px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 14px;
+  background: var(--or);
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s;
+}
+
+#payBtn:not(:disabled):hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255,106,19,.25);
+}
+
+#payBtn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.pnote {
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+@media(max-width: 500px) {
+  #donateMain {
+    padding: 22px 16px;
+  }
+
+  #amounts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Foodora</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+
+<body data-page="donate">
+
+  <div id="nav"></div>
+
+  <main class="wrap" style="max-width:700px;padding:60px 20px">
+
+    <section id="donateMain">
+      <h1>❤️ Support Foodora</h1>
+      <p>Support our project and help us grow!</p>
+
+      <form id="donateForm">
+
+        <h2>Choose donation amount</h2>
+        <div id="amounts"></div>
+
+        <div id="customBox" hidden>
+          <label for="customIn">Custom amount (UZS)</label>
+          <input id="customIn" type="text" placeholder="Enter amount">
+          <p id="customErr"></p>
+        </div>
+
+        <h2>Payment method</h2>
+
+        <div id="methods">
+  <button type="button" class="method" data-method="click">
+    🔵 Click
+  </button>
+
+  <button type="button" class="method" data-method="payme">
+    🟢 Payme
+  </button>
+</div>
+
+        <h2>Donation summary</h2>
+        <p>Amount: <strong id="sumAmount">10 000 UZS</strong></p>
+        <p>Payment: <strong id="sumMethod">Choose below</strong></p>
+
+        <button id="payBtn" type="submit" disabled>
+          Choose a payment method
+        </button>
+
+        <div id="payNote" hidden></div>
+
+      </form>
+    </section>
+
+    <section id="result" hidden></section>
+
+  </main>
+
+  <div id="foot"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/donate-config.js"></script>
+  <script src="js/donate.js"></script>
+
+</body>
+</html>

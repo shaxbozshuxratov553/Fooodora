@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurants | Foodora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/layout.css">
+</head>
+<body data-page="restaurants" data-root="">
+<div id="nav"></div>
+<main>
+<section class="wrap sec" id="listView" hidden>
+ <div class="sec-h"><h1 class="h2">Restaurants near you</h1><span id="count" class="muted"></span></div>
+ <div class="filters"><input id="rq" class="field" placeholder="Search restaurants or cuisine" aria-label="Search restaurants"></div>
+ <div class="grid g3" id="rests"></div>
+</section>
+<section id="detailView" hidden>
+ <div id="rhead"></div>
+ <div class="wrap sec"><div class="chips" id="dchips"></div><div class="grid" id="dlist"></div></div>
+</section>
+</main>
+<div id="foot"></div>
+<div id="toasts"></div>
+<div id="modal" class="modal" hidden></div>
+<script src="js/utils.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
